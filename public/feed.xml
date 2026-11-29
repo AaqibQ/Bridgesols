@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Microsoft Advertising (Bing Ads) for Small Businesses: A Practical Guide to an Underused PPC Channel</title>
+    <link>https://bridgesols.com/articles/microsoft-advertising-bing-ads-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/microsoft-advertising-bing-ads-guide.html</guid>
+    <pubDate>Sun, 29 Nov 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>How Microsoft Advertising actually differs from Google Ads — lower competition, a desktop-leaning audience, LinkedIn Profile targeting, and how to import an existing campaign without wasting budget.</description>
+  </item>
   <item>
     <title>Google Shopping Ads: A Practical Guide to Performance Max and Product Feeds</title>
     <link>https://bridgesols.com/articles/google-shopping-ads-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 29 Oct 2026 07:30:00 GMT</pubDate>
     <category>Online Business</category>
     <description>Listing fees, transaction fees, and offsite ads explained, plus Etsy SEO, pricing, and the paperwork that catches new US sellers off guard.</description>
-  </item>
-  <item>
-    <title>Pinterest Marketing for Small Businesses: A Practical Guide to Driving Traffic and Sales</title>
-    <link>https://bridgesols.com/articles/pinterest-marketing-for-small-businesses.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/pinterest-marketing-for-small-businesses.html</guid>
-    <pubDate>Wed, 28 Oct 2026 07:30:00 GMT</pubDate>
-    <category>Digital Marketing</category>
-    <description>Why Pinterest behaves like a search engine instead of a social feed, who it actually works for, setting up a business account correctly, Pinterest SEO, and the metrics that tell you whether it&apos;s working.</description>
   </item>
 </channel>
 </rss>

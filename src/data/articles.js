@@ -902,6 +902,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["google shopping", "performance max", "digital marketing"]
+  },
+  {
+    slug: "microsoft-advertising-bing-ads-guide",
+    title: "Microsoft Advertising (Bing Ads) for Small Businesses: A Practical Guide to an Underused PPC Channel",
+    excerpt:
+      "How Microsoft Advertising actually differs from Google Ads — lower competition, a desktop-leaning audience, LinkedIn Profile targeting, and how to import an existing campaign without wasting budget.",
+    category: "Digital Marketing",
+    date: "2026-11-29",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["microsoft advertising", "bing ads", "digital marketing"]
   }
 ];
 
