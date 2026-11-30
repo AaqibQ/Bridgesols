@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>TikTok Marketing for Businesses in Pakistan: A Practical Guide to a Mobile-First, No-Shop Market</title>
+    <link>https://bridgesols.com/articles/tiktok-marketing-for-businesses-in-pakistan.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/tiktok-marketing-for-businesses-in-pakistan.html</guid>
+    <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>Content that performs in Pakistan&apos;s Urdu-English TikTok feed, how to sell without TikTok Shop, realistic PKR ad costs, and the platform&apos;s ban-and-reinstate history every business should plan around.</description>
+  </item>
   <item>
     <title>Microsoft Advertising (Bing Ads) for Small Businesses: A Practical Guide to an Underused PPC Channel</title>
     <link>https://bridgesols.com/articles/microsoft-advertising-bing-ads-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 30 Oct 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>Rule-based chatbots versus AI chatbots versus live chat, how to choose a tool without over-paying, a real setup walkthrough, and the mistakes that make a chat widget worse than no chat at all.</description>
-  </item>
-  <item>
-    <title>Selling on Etsy: A Practical Guide for US Small Businesses</title>
-    <link>https://bridgesols.com/articles/selling-on-etsy-us-small-businesses.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/selling-on-etsy-us-small-businesses.html</guid>
-    <pubDate>Thu, 29 Oct 2026 07:30:00 GMT</pubDate>
-    <category>Online Business</category>
-    <description>Listing fees, transaction fees, and offsite ads explained, plus Etsy SEO, pricing, and the paperwork that catches new US sellers off guard.</description>
   </item>
 </channel>
 </rss>

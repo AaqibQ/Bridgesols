@@ -102,7 +102,8 @@ export default defineConfig({
         article80: resolve(root, "articles/account-based-marketing-for-b2b-small-businesses.html"),
         article81: resolve(root, "articles/sms-marketing-for-businesses-in-uae.html"),
         article82: resolve(root, "articles/google-shopping-ads-guide.html"),
-        article83: resolve(root, "articles/microsoft-advertising-bing-ads-guide.html")
+        article83: resolve(root, "articles/microsoft-advertising-bing-ads-guide.html"),
+        article84: resolve(root, "articles/tiktok-marketing-for-businesses-in-pakistan.html")
       }
     }
   }

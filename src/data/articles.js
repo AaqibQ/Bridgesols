@@ -913,6 +913,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["microsoft advertising", "bing ads", "digital marketing"]
+  },
+  {
+    slug: "tiktok-marketing-for-businesses-in-pakistan",
+    title: "TikTok Marketing for Businesses in Pakistan: A Practical Guide to a Mobile-First, No-Shop Market",
+    excerpt:
+      "Content that performs in Pakistan's Urdu-English TikTok feed, how to sell without TikTok Shop, realistic PKR ad costs, and the platform's ban-and-reinstate history every business should plan around.",
+    category: "Digital Marketing",
+    date: "2026-11-30",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["pakistan", "tiktok marketing", "digital marketing"]
   }
 ];
 
