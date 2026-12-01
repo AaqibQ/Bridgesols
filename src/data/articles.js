@@ -924,6 +924,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["pakistan", "tiktok marketing", "digital marketing"]
+  },
+  {
+    slug: "competitor-analysis-for-small-business-marketing",
+    title: "Competitor Analysis for Small Business Marketing: A Practical Guide to Learning From What's Already Working",
+    excerpt:
+      "A practical guide to analyzing competitors' SEO, ads, content, and pricing with free tools — and turning what you find into decisions, not a report nobody reads.",
+    category: "Digital Marketing",
+    date: "2026-12-01",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["competitor analysis", "digital marketing", "market research"]
   }
 ];
 
