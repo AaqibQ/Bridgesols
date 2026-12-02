@@ -935,6 +935,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["competitor analysis", "digital marketing", "market research"]
+  },
+  {
+    slug: "nextdoor-marketing-for-us-small-businesses",
+    title: "Nextdoor Marketing for US Small Businesses: A Practical Guide to Reaching Neighbors Online",
+    excerpt:
+      "Claiming a Nextdoor Business Page, how neighbor recommendations differ from star reviews, Local Deals, realistic Nextdoor Ads costs, and the mistakes that get accounts banned.",
+    category: "Digital Marketing",
+    date: "2026-12-02",
+    readingTime: "11 min read",
+    author: "BridgeSols Editorial",
+    tags: ["usa", "nextdoor marketing", "digital marketing"]
   }
 ];
 
