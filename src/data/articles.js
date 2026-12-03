@@ -946,6 +946,17 @@ export const articles = [
     readingTime: "11 min read",
     author: "BridgeSols Editorial",
     tags: ["usa", "nextdoor marketing", "digital marketing"]
+  },
+  {
+    slug: "app-store-optimization-aso-guide",
+    title: "App Store Optimization (ASO): A Practical Guide to Getting a Mobile App Discovered and Downloaded",
+    excerpt:
+      "How app store search and browse ranking actually work on the App Store and Google Play, keyword research for app listings, conversion-focused screenshots, and the review and update cadence that keeps an app visible.",
+    category: "Digital Marketing",
+    date: "2026-12-03",
+    readingTime: "13 min read",
+    author: "BridgeSols Editorial",
+    tags: ["aso", "app marketing", "digital marketing"]
   }
 ];
 

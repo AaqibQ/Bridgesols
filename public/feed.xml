@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 02 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>App Store Optimization (ASO): A Practical Guide to Getting a Mobile App Discovered and Downloaded</title>
+    <link>https://bridgesols.com/articles/app-store-optimization-aso-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/app-store-optimization-aso-guide.html</guid>
+    <pubDate>Thu, 03 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>How app store search and browse ranking actually work on the App Store and Google Play, keyword research for app listings, conversion-focused screenshots, and the review and update cadence that keeps an app visible.</description>
+  </item>
   <item>
     <title>Nextdoor Marketing for US Small Businesses: A Practical Guide to Reaching Neighbors Online</title>
     <link>https://bridgesols.com/articles/nextdoor-marketing-for-us-small-businesses.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 02 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>Why Snapchat still reaches Gulf audiences other platforms miss, setting up Snapchat Business and Snap Ads, AED ad costs, local creators, and the mistakes that waste a UAE Snapchat budget fastest.</description>
-  </item>
-  <item>
-    <title>Website Migration SEO Checklist: How to Change Domains or Platforms Without Losing Rankings</title>
-    <link>https://bridgesols.com/articles/website-migration-seo-checklist.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/website-migration-seo-checklist.html</guid>
-    <pubDate>Sun, 01 Nov 2026 07:30:00 GMT</pubDate>
-    <category>SEO</category>
-    <description>URL mapping, redirect mapping, staging validation, and the post-launch monitoring that keeps a domain or platform migration from collapsing your search rankings.</description>
   </item>
 </channel>
 </rss>
