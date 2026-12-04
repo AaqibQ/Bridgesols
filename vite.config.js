@@ -106,7 +106,8 @@ export default defineConfig({
         article84: resolve(root, "articles/tiktok-marketing-for-businesses-in-pakistan.html"),
         article85: resolve(root, "articles/competitor-analysis-for-small-business-marketing.html"),
         article86: resolve(root, "articles/nextdoor-marketing-for-us-small-businesses.html"),
-        article87: resolve(root, "articles/app-store-optimization-aso-guide.html")
+        article87: resolve(root, "articles/app-store-optimization-aso-guide.html"),
+        article88: resolve(root, "articles/linkedin-marketing-for-businesses-in-pakistan.html")
       }
     }
   }
