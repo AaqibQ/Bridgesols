@@ -968,6 +968,17 @@ export const articles = [
     readingTime: "13 min read",
     author: "BridgeSols Editorial",
     tags: ["aso", "app marketing", "digital marketing"]
+  },
+  {
+    slug: "local-seo-for-businesses-in-the-uae",
+    title: "Local SEO for Businesses in the UAE: Ranking in Google's Map Pack Across the Emirates",
+    excerpt:
+      "Why flexi-desk addresses get UAE Google Business Profiles suspended, how to manage separate listings across Dubai, Abu Dhabi, and Sharjah, and the review and citation tactics that actually move a business into the map pack.",
+    category: "SEO",
+    date: "2026-12-05",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["uae", "local seo", "google business profile"]
   }
 ];
 
