@@ -979,6 +979,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["uae", "local seo", "google business profile"]
+  },
+  {
+    slug: "content-marketing-for-us-small-businesses",
+    title: "Content Marketing for US Small Businesses: Standing Out in an AI-Saturated, Zero-Click Market",
+    excerpt:
+      "Why zero-click search and AI-generated content have changed what works for US small business content, and how to build an owned audience, earn genuine authority, and plan around the US retail calendar.",
+    category: "Content Marketing",
+    date: "2026-12-06",
+    readingTime: "13 min read",
+    author: "BridgeSols Editorial",
+    tags: ["usa", "content marketing", "ai search"]
   }
 ];
 
