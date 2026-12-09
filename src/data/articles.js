@@ -1001,6 +1001,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["pakistan", "web hosting", "website growth"]
+  },
+  {
+    slug: "linkedin-marketing-for-businesses-in-uae",
+    title: "LinkedIn Marketing for Businesses in the UAE: A Practical Guide to B2B Lead Generation in a Free Zone Economy",
+    excerpt:
+      "Building a profile and company page that read as credible to corporate and government buyers, VAT and billing realities, Sales Navigator and outreach, and the mistakes that get accounts restricted.",
+    category: "Digital Marketing",
+    date: "2026-12-09",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["uae", "linkedin marketing", "digital marketing"]
   }
 ];
 
