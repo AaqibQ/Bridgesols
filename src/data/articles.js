@@ -1012,6 +1012,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["uae", "linkedin marketing", "digital marketing"]
+  },
+  {
+    slug: "lead-magnets-ebooks-email-signups-guide",
+    title: "Lead Magnets and Ebooks: A Practical Guide to Turning Website Visitors Into Email Subscribers",
+    excerpt:
+      "Choosing a lead magnet topic and format that's worth an email address, designing and writing it without a design team, the delivery mechanics, and the mistakes that fill a list with addresses that never open an email.",
+    category: "Content Marketing",
+    date: "2026-12-10",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["lead magnets", "content marketing", "email list growth"]
   }
 ];
 
