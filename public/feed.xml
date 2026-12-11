@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>How to Measure Marketing ROI: A Practical Guide to Attribution for Small Businesses</title>
+    <link>https://bridgesols.com/articles/marketing-roi-attribution-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/marketing-roi-attribution-guide.html</guid>
+    <pubDate>Fri, 11 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>CAC and LTV, UTM tracking setup, attribution models compared, and the mistakes that quietly distort the numbers — a practical ROI guide for small businesses.</description>
+  </item>
   <item>
     <title>Lead Magnets and Ebooks: A Practical Guide to Turning Website Visitors Into Email Subscribers</title>
     <link>https://bridgesols.com/articles/lead-magnets-ebooks-email-signups-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 09 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>What the UAE&apos;s PDPL and Cybercrime Law actually require from a business sending marketing emails — opt-in consent, data subject rights, cross-border transfer limits, and the penalties for getting it wrong.</description>
-  </item>
-  <item>
-    <title>Customer Loyalty Programs for Small Businesses: A Practical Guide to Turning Repeat Customers Into Revenue</title>
-    <link>https://bridgesols.com/articles/customer-loyalty-programs-small-business-guide.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/customer-loyalty-programs-small-business-guide.html</guid>
-    <pubDate>Sun, 08 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Digital Marketing</category>
-    <description>How to design a loyalty program that actually changes buying behavior — points vs. tiers vs. paid membership, reward sizing against margin, software options, and the metrics that prove it&apos;s working.</description>
   </item>
 </channel>
 </rss>

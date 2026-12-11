@@ -1023,6 +1023,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["lead magnets", "content marketing", "email list growth"]
+  },
+  {
+    slug: "marketing-roi-attribution-guide",
+    title: "How to Measure Marketing ROI: A Practical Guide to Attribution for Small Businesses",
+    excerpt:
+      "CAC and LTV, UTM tracking setup, attribution models compared, and the mistakes that quietly distort the numbers — a practical ROI guide for small businesses.",
+    category: "Digital Marketing",
+    date: "2026-12-11",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["marketing roi", "attribution", "digital marketing"]
   }
 ];
 
