@@ -113,7 +113,8 @@ export default defineConfig({
         article91: resolve(root, "articles/website-hosting-for-businesses-in-pakistan.html"),
         article92: resolve(root, "articles/linkedin-marketing-for-businesses-in-uae.html"),
         article93: resolve(root, "articles/lead-magnets-ebooks-email-signups-guide.html"),
-        article94: resolve(root, "articles/marketing-roi-attribution-guide.html")
+        article94: resolve(root, "articles/marketing-roi-attribution-guide.html"),
+        article95: resolve(root, "articles/sms-marketing-for-businesses-in-pakistan.html")
       }
     }
   }

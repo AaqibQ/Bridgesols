@@ -1034,6 +1034,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["marketing roi", "attribution", "digital marketing"]
+  },
+  {
+    slug: "sms-marketing-for-businesses-in-pakistan",
+    title: "SMS Marketing for Businesses in Pakistan: A Practical Guide to PTA Header Registration and the DND Registry",
+    excerpt:
+      "Why a business in Pakistan can't just buy bulk SMS credits and start sending — PTA Header registration, the DND registry, licensed aggregators, and the realistic bulk SMS process.",
+    category: "Digital Marketing",
+    date: "2026-12-12",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["pakistan", "sms marketing", "digital marketing"]
   }
 ];
 
