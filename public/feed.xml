@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 12 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Heatmaps and Session Recordings: A Practical Guide to Seeing How Visitors Actually Use Your Website</title>
+    <link>https://bridgesols.com/articles/heatmaps-session-recordings-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/heatmaps-session-recordings-guide.html</guid>
+    <pubDate>Sun, 13 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Website Growth</category>
+    <description>What heatmaps and session recordings actually show that analytics reports can&apos;t, how to choose a tool, what patterns are worth acting on, and how to turn a recording into a real fix.</description>
+  </item>
   <item>
     <title>SMS Marketing for Businesses in Pakistan: A Practical Guide to PTA Header Registration and the DND Registry</title>
     <link>https://bridgesols.com/articles/sms-marketing-for-businesses-in-pakistan.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 11 Nov 2026 07:30:00 GMT</pubDate>
     <category>SEO</category>
     <description>How to audit an existing site&apos;s content with free Search Console and GA4 data — which pages to keep, update, merge, or prune — and how to do it without losing rankings.</description>
-  </item>
-  <item>
-    <title>Image SEO: A Practical Guide to Optimizing Images for Search Visibility and Page Speed</title>
-    <link>https://bridgesols.com/articles/image-seo-optimization-guide.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/image-seo-optimization-guide.html</guid>
-    <pubDate>Tue, 10 Nov 2026 07:30:00 GMT</pubDate>
-    <category>SEO</category>
-    <description>How to name, compress, and mark up images so they rank in Google Images, don&apos;t drag down Core Web Vitals, and actually support the page they sit on — no keyword-stuffed alt text.</description>
   </item>
 </channel>
 </rss>

@@ -1045,6 +1045,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["pakistan", "sms marketing", "digital marketing"]
+  },
+  {
+    slug: "heatmaps-session-recordings-guide",
+    title: "Heatmaps and Session Recordings: A Practical Guide to Seeing How Visitors Actually Use Your Website",
+    excerpt:
+      "What heatmaps and session recordings actually show that analytics reports can't, how to choose a tool, what patterns are worth acting on, and how to turn a recording into a real fix.",
+    category: "Website Growth",
+    date: "2026-12-13",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["heatmaps", "session recordings", "website growth"]
   }
 ];
 
