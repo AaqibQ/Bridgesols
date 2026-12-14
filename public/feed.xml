@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Payment Processing for US Small Businesses: Stripe, PayPal, Square, and Merchant Account Fees Compared</title>
+    <link>https://bridgesols.com/articles/payment-processing-for-us-small-businesses.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/payment-processing-for-us-small-businesses.html</guid>
+    <pubDate>Mon, 14 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Online Business</category>
+    <description>Flat-rate vs. interchange-plus pricing, chargeback handling, and which processor actually fits a US small business&apos;s volume and risk profile — a practical comparison of Stripe, PayPal, Square, and traditional merchant accounts.</description>
+  </item>
   <item>
     <title>Heatmaps and Session Recordings: A Practical Guide to Seeing How Visitors Actually Use Your Website</title>
     <link>https://bridgesols.com/articles/heatmaps-session-recordings-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 12 Nov 2026 07:30:00 GMT</pubDate>
     <category>Website Growth</category>
     <description>A practical guide to choosing web hosting for a small business site — shared, VPS, cloud, and managed WordPress hosting compared, what actually affects speed and uptime, and how to migrate without downtime.</description>
-  </item>
-  <item>
-    <title>SEO Content Audits: A Practical Guide to Finding and Fixing Underperforming Pages</title>
-    <link>https://bridgesols.com/articles/seo-content-audit-guide.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/seo-content-audit-guide.html</guid>
-    <pubDate>Wed, 11 Nov 2026 07:30:00 GMT</pubDate>
-    <category>SEO</category>
-    <description>How to audit an existing site&apos;s content with free Search Console and GA4 data — which pages to keep, update, merge, or prune — and how to do it without losing rankings.</description>
   </item>
 </channel>
 </rss>

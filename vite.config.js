@@ -115,7 +115,8 @@ export default defineConfig({
         article93: resolve(root, "articles/lead-magnets-ebooks-email-signups-guide.html"),
         article94: resolve(root, "articles/marketing-roi-attribution-guide.html"),
         article95: resolve(root, "articles/sms-marketing-for-businesses-in-pakistan.html"),
-        article96: resolve(root, "articles/heatmaps-session-recordings-guide.html")
+        article96: resolve(root, "articles/heatmaps-session-recordings-guide.html"),
+        article97: resolve(root, "articles/payment-processing-for-us-small-businesses.html")
       }
     }
   }
