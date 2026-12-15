@@ -1067,6 +1067,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["usa", "payment processing", "online business"]
+  },
+  {
+    slug: "eeat-seo-guide",
+    title: "E-E-A-T and SEO: A Practical Guide to Building Experience, Expertise, Authority, and Trust Signals",
+    excerpt:
+      "What E-E-A-T actually means in Google's quality rater guidelines, the concrete on-page and off-page signals that build it, and how a small business site can earn it without faking credentials.",
+    category: "SEO",
+    date: "2026-12-15",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["eeat", "seo", "trust signals"]
   }
 ];
 

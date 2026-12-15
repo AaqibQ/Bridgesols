@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>E-E-A-T and SEO: A Practical Guide to Building Experience, Expertise, Authority, and Trust Signals</title>
+    <link>https://bridgesols.com/articles/eeat-seo-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/eeat-seo-guide.html</guid>
+    <pubDate>Tue, 15 Dec 2026 07:30:00 GMT</pubDate>
+    <category>SEO</category>
+    <description>What E-E-A-T actually means in Google&apos;s quality rater guidelines, the concrete on-page and off-page signals that build it, and how a small business site can earn it without faking credentials.</description>
+  </item>
   <item>
     <title>Payment Processing for US Small Businesses: Stripe, PayPal, Square, and Merchant Account Fees Compared</title>
     <link>https://bridgesols.com/articles/payment-processing-for-us-small-businesses.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 13 Nov 2026 07:30:00 GMT</pubDate>
     <category>SEO</category>
     <description>Google Business Profile verification, NAP consistency, and review generation all behave differently in Karachi, Lahore, and Islamabad than US-centric playbooks assume — a practical local SEO guide for Pakistan.</description>
-  </item>
-  <item>
-    <title>Web Hosting for Small Businesses: Shared, VPS, and Cloud Hosting Compared</title>
-    <link>https://bridgesols.com/articles/web-hosting-guide-small-business.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/web-hosting-guide-small-business.html</guid>
-    <pubDate>Thu, 12 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Website Growth</category>
-    <description>A practical guide to choosing web hosting for a small business site — shared, VPS, cloud, and managed WordPress hosting compared, what actually affects speed and uptime, and how to migrate without downtime.</description>
   </item>
 </channel>
 </rss>
