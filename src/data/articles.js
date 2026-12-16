@@ -1078,6 +1078,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["eeat", "seo", "trust signals"]
+  },
+  {
+    slug: "cookie-consent-privacy-compliance-guide",
+    title: "Cookie Consent and Privacy Compliance: A Practical Guide for Small Business Websites",
+    excerpt:
+      "What GDPR and CCPA/CPRA actually require from a small business website, how to categorize cookies, set up a consent banner, and configure Google Consent Mode — without an enterprise compliance budget.",
+    category: "Website Growth",
+    date: "2026-12-16",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["cookie consent", "privacy compliance", "website growth"]
   }
 ];
 

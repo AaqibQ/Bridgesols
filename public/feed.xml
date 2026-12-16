@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 15 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Cookie Consent and Privacy Compliance: A Practical Guide for Small Business Websites</title>
+    <link>https://bridgesols.com/articles/cookie-consent-privacy-compliance-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/cookie-consent-privacy-compliance-guide.html</guid>
+    <pubDate>Wed, 16 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Website Growth</category>
+    <description>What GDPR and CCPA/CPRA actually require from a small business website, how to categorize cookies, set up a consent banner, and configure Google Consent Mode — without an enterprise compliance budget.</description>
+  </item>
   <item>
     <title>E-E-A-T and SEO: A Practical Guide to Building Experience, Expertise, Authority, and Trust Signals</title>
     <link>https://bridgesols.com/articles/eeat-seo-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 14 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>VAT on ad spend, free-zone vs. mainland billing, bilingual creative, and budgeting against some of the Gulf&apos;s highest CPMs — a practical Facebook and Instagram Ads guide for businesses in the UAE.</description>
-  </item>
-  <item>
-    <title>Local SEO for Businesses in Pakistan: Ranking in Google&apos;s Map Pack</title>
-    <link>https://bridgesols.com/articles/local-seo-for-businesses-in-pakistan.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/local-seo-for-businesses-in-pakistan.html</guid>
-    <pubDate>Fri, 13 Nov 2026 07:30:00 GMT</pubDate>
-    <category>SEO</category>
-    <description>Google Business Profile verification, NAP consistency, and review generation all behave differently in Karachi, Lahore, and Islamabad than US-centric playbooks assume — a practical local SEO guide for Pakistan.</description>
   </item>
 </channel>
 </rss>
