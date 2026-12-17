@@ -1089,6 +1089,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["cookie consent", "privacy compliance", "website growth"]
+  },
+  {
+    slug: "payment-gateways-for-ecommerce-uae",
+    title: "Payment Gateways for E-Commerce in the UAE: Telr, PayTabs, and Bank Merchant Accounts Compared",
+    excerpt:
+      "A practical guide to accepting online payments in the UAE — comparing Telr, PayTabs, Amazon Payment Services, Network International, and bank merchant accounts, plus VAT, free zone licensing hurdles, and settlement realities.",
+    category: "Online Business",
+    date: "2026-12-17",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["uae", "payment gateways", "online business"]
   }
 ];
 

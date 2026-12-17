@@ -118,7 +118,8 @@ export default defineConfig({
         article96: resolve(root, "articles/heatmaps-session-recordings-guide.html"),
         article97: resolve(root, "articles/payment-processing-for-us-small-businesses.html"),
         article98: resolve(root, "articles/eeat-seo-guide.html"),
-        article99: resolve(root, "articles/cookie-consent-privacy-compliance-guide.html")
+        article99: resolve(root, "articles/cookie-consent-privacy-compliance-guide.html"),
+        article100: resolve(root, "articles/payment-gateways-for-ecommerce-uae.html")
       }
     }
   }

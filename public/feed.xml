@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Payment Gateways for E-Commerce in the UAE: Telr, PayTabs, and Bank Merchant Accounts Compared</title>
+    <link>https://bridgesols.com/articles/payment-gateways-for-ecommerce-uae.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/payment-gateways-for-ecommerce-uae.html</guid>
+    <pubDate>Thu, 17 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Online Business</category>
+    <description>A practical guide to accepting online payments in the UAE — comparing Telr, PayTabs, Amazon Payment Services, Network International, and bank merchant accounts, plus VAT, free zone licensing hurdles, and settlement realities.</description>
+  </item>
   <item>
     <title>Cookie Consent and Privacy Compliance: A Practical Guide for Small Business Websites</title>
     <link>https://bridgesols.com/articles/cookie-consent-privacy-compliance-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 15 Nov 2026 07:30:00 GMT</pubDate>
     <category>Online Business</category>
     <description>Real costs once apps and plugins are counted, US sales tax and payment processing, design flexibility, SEO, and scalability — a practical comparison for US small businesses choosing an e-commerce platform.</description>
-  </item>
-  <item>
-    <title>Facebook Ads for Businesses in the UAE: A Practical Guide to Meta Advertising</title>
-    <link>https://bridgesols.com/articles/facebook-ads-for-businesses-in-uae.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/facebook-ads-for-businesses-in-uae.html</guid>
-    <pubDate>Sat, 14 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Digital Marketing</category>
-    <description>VAT on ad spend, free-zone vs. mainland billing, bilingual creative, and budgeting against some of the Gulf&apos;s highest CPMs — a practical Facebook and Instagram Ads guide for businesses in the UAE.</description>
   </item>
 </channel>
 </rss>
