@@ -1100,6 +1100,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["uae", "payment gateways", "online business"]
+  },
+  {
+    slug: "robots-txt-xml-sitemaps-guide",
+    title: "Robots.txt and XML Sitemaps: A Practical Guide to Controlling Search Engine Crawling",
+    excerpt:
+      "How robots.txt and XML sitemaps actually work, the difference between blocking a page and keeping it out of the index, real syntax examples, and the mistakes that accidentally de-index a site.",
+    category: "SEO",
+    date: "2026-12-18",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["robots.txt", "xml sitemaps", "technical seo"]
   }
 ];
 

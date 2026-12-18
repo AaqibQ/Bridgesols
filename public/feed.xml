@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Robots.txt and XML Sitemaps: A Practical Guide to Controlling Search Engine Crawling</title>
+    <link>https://bridgesols.com/articles/robots-txt-xml-sitemaps-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/robots-txt-xml-sitemaps-guide.html</guid>
+    <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
+    <category>SEO</category>
+    <description>How robots.txt and XML sitemaps actually work, the difference between blocking a page and keeping it out of the index, real syntax examples, and the mistakes that accidentally de-index a site.</description>
+  </item>
   <item>
     <title>Payment Gateways for E-Commerce in the UAE: Telr, PayTabs, and Bank Merchant Accounts Compared</title>
     <link>https://bridgesols.com/articles/payment-gateways-for-ecommerce-uae.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 18 Nov 2026 07:30:00 GMT</pubDate>
     <category>Content Marketing</category>
     <description>Choosing a format, picking software without over-paying, a realistic promotion timeline, running the session, and the follow-up sequence that&apos;s usually where most of the conversion actually happens.</description>
-  </item>
-  <item>
-    <title>Shopify vs. WooCommerce for US Small Businesses: Choosing the Right E-Commerce Platform in 2026</title>
-    <link>https://bridgesols.com/articles/shopify-vs-woocommerce-us-small-business.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/shopify-vs-woocommerce-us-small-business.html</guid>
-    <pubDate>Sun, 15 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Online Business</category>
-    <description>Real costs once apps and plugins are counted, US sales tax and payment processing, design flexibility, SEO, and scalability — a practical comparison for US small businesses choosing an e-commerce platform.</description>
   </item>
 </channel>
 </rss>

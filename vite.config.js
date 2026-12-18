@@ -119,7 +119,8 @@ export default defineConfig({
         article97: resolve(root, "articles/payment-processing-for-us-small-businesses.html"),
         article98: resolve(root, "articles/eeat-seo-guide.html"),
         article99: resolve(root, "articles/cookie-consent-privacy-compliance-guide.html"),
-        article100: resolve(root, "articles/payment-gateways-for-ecommerce-uae.html")
+        article100: resolve(root, "articles/payment-gateways-for-ecommerce-uae.html"),
+        article101: resolve(root, "articles/robots-txt-xml-sitemaps-guide.html")
       }
     }
   }
