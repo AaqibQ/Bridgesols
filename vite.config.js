@@ -120,7 +120,8 @@ export default defineConfig({
         article98: resolve(root, "articles/eeat-seo-guide.html"),
         article99: resolve(root, "articles/cookie-consent-privacy-compliance-guide.html"),
         article100: resolve(root, "articles/payment-gateways-for-ecommerce-uae.html"),
-        article101: resolve(root, "articles/robots-txt-xml-sitemaps-guide.html")
+        article101: resolve(root, "articles/robots-txt-xml-sitemaps-guide.html"),
+        article102: resolve(root, "articles/google-algorithm-updates-recovery-guide.html")
       }
     }
   }

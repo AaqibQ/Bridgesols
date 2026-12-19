@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Google Algorithm Updates: A Practical Guide to Diagnosing and Recovering From a Ranking Drop</title>
+    <link>https://bridgesols.com/articles/google-algorithm-updates-recovery-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/google-algorithm-updates-recovery-guide.html</guid>
+    <pubDate>Sat, 19 Dec 2026 07:30:00 GMT</pubDate>
+    <category>SEO</category>
+    <description>How to tell whether a traffic drop is a confirmed Google algorithm update, how to diagnose what actually changed using Search Console, and a realistic recovery framework — without panic fixes that make it worse.</description>
+  </item>
   <item>
     <title>Robots.txt and XML Sitemaps: A Practical Guide to Controlling Search Engine Crawling</title>
     <link>https://bridgesols.com/articles/robots-txt-xml-sitemaps-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 19 Nov 2026 07:30:00 GMT</pubDate>
     <category>Online Business</category>
     <description>A practical guide to accepting online payments in Pakistan — comparing JazzCash, Easypaisa, and bank-based gateways, integration steps, real fees, settlement times, and how to combine them with cash on delivery.</description>
-  </item>
-  <item>
-    <title>Webinar Marketing for Small Businesses: A Practical Guide to Hosting Live Events That Generate Leads</title>
-    <link>https://bridgesols.com/articles/webinar-marketing-for-small-businesses.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/webinar-marketing-for-small-businesses.html</guid>
-    <pubDate>Wed, 18 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Content Marketing</category>
-    <description>Choosing a format, picking software without over-paying, a realistic promotion timeline, running the session, and the follow-up sequence that&apos;s usually where most of the conversion actually happens.</description>
   </item>
 </channel>
 </rss>

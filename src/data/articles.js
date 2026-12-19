@@ -1111,6 +1111,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["robots.txt", "xml sitemaps", "technical seo"]
+  },
+  {
+    slug: "google-algorithm-updates-recovery-guide",
+    title: "Google Algorithm Updates: A Practical Guide to Diagnosing and Recovering From a Ranking Drop",
+    excerpt:
+      "How to tell whether a traffic drop is a confirmed Google algorithm update, how to diagnose what actually changed using Search Console, and a realistic recovery framework — without panic fixes that make it worse.",
+    category: "SEO",
+    date: "2026-12-19",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["algorithm updates", "google core update", "seo"]
   }
 ];
 
