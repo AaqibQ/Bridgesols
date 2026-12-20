@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 19 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>On-Site Search Optimization: A Practical Guide to Helping Visitors Find What They&apos;re Actually Looking For</title>
+    <link>https://bridgesols.com/articles/on-site-search-optimization-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/on-site-search-optimization-guide.html</guid>
+    <pubDate>Sun, 20 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Website Growth</category>
+    <description>Why most on-site search boxes quietly lose customers, how to audit zero-result searches, synonym and typo handling, filters, and the tools and metrics that prove it&apos;s working.</description>
+  </item>
   <item>
     <title>Google Algorithm Updates: A Practical Guide to Diagnosing and Recovering From a Ranking Drop</title>
     <link>https://bridgesols.com/articles/google-algorithm-updates-recovery-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 20 Nov 2026 07:30:00 GMT</pubDate>
     <category>SEO</category>
     <description>Setting up a property, reading the Performance and Indexing reports, submitting sitemaps, fixing indexing issues, and a realistic weekly routine for checking search performance.</description>
-  </item>
-  <item>
-    <title>Payment Gateways for E-Commerce in Pakistan: JazzCash, Easypaisa, and Bank Integration Compared</title>
-    <link>https://bridgesols.com/articles/payment-gateways-for-ecommerce-pakistan.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/payment-gateways-for-ecommerce-pakistan.html</guid>
-    <pubDate>Thu, 19 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Online Business</category>
-    <description>A practical guide to accepting online payments in Pakistan — comparing JazzCash, Easypaisa, and bank-based gateways, integration steps, real fees, settlement times, and how to combine them with cash on delivery.</description>
   </item>
 </channel>
 </rss>

@@ -1122,6 +1122,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["algorithm updates", "google core update", "seo"]
+  },
+  {
+    slug: "on-site-search-optimization-guide",
+    title: "On-Site Search Optimization: A Practical Guide to Helping Visitors Find What They're Actually Looking For",
+    excerpt:
+      "Why most on-site search boxes quietly lose customers, how to audit zero-result searches, synonym and typo handling, filters, and the tools and metrics that prove it's working.",
+    category: "Website Growth",
+    date: "2026-12-20",
+    readingTime: "11 min read",
+    author: "BridgeSols Editorial",
+    tags: ["site search", "website growth", "ux"]
   }
 ];
 

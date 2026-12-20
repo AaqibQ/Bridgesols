@@ -121,7 +121,8 @@ export default defineConfig({
         article99: resolve(root, "articles/cookie-consent-privacy-compliance-guide.html"),
         article100: resolve(root, "articles/payment-gateways-for-ecommerce-uae.html"),
         article101: resolve(root, "articles/robots-txt-xml-sitemaps-guide.html"),
-        article102: resolve(root, "articles/google-algorithm-updates-recovery-guide.html")
+        article102: resolve(root, "articles/google-algorithm-updates-recovery-guide.html"),
+        article103: resolve(root, "articles/on-site-search-optimization-guide.html")
       }
     }
   }
