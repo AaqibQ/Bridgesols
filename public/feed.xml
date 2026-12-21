@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 20 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Google Tag Manager and Conversion Tracking: A Practical Guide for Small Business Websites</title>
+    <link>https://bridgesols.com/articles/google-tag-manager-conversion-tracking-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/google-tag-manager-conversion-tracking-guide.html</guid>
+    <pubDate>Mon, 21 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Website Growth</category>
+    <description>Setting up Google Tag Manager correctly, defining conversion events that actually mean something, adding the GA4 and ad pixel tags most small businesses need, and testing changes before they go live.</description>
+  </item>
   <item>
     <title>On-Site Search Optimization: A Practical Guide to Helping Visitors Find What They&apos;re Actually Looking For</title>
     <link>https://bridgesols.com/articles/on-site-search-optimization-guide.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 21 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>Setting up TikTok for Business in the UAE, bilingual content that performs with an expat-majority audience, TikTok Shop UAE, AED ad costs, and the Gulf creator economy.</description>
-  </item>
-  <item>
-    <title>Google Search Console for Beginners: A Practical Guide to Monitoring and Fixing Search Performance</title>
-    <link>https://bridgesols.com/articles/google-search-console-guide.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/google-search-console-guide.html</guid>
-    <pubDate>Fri, 20 Nov 2026 07:30:00 GMT</pubDate>
-    <category>SEO</category>
-    <description>Setting up a property, reading the Performance and Indexing reports, submitting sitemaps, fixing indexing issues, and a realistic weekly routine for checking search performance.</description>
   </item>
 </channel>
 </rss>

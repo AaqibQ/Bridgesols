@@ -1133,6 +1133,17 @@ export const articles = [
     readingTime: "11 min read",
     author: "BridgeSols Editorial",
     tags: ["site search", "website growth", "ux"]
+  },
+  {
+    slug: "google-tag-manager-conversion-tracking-guide",
+    title: "Google Tag Manager and Conversion Tracking: A Practical Guide for Small Business Websites",
+    excerpt:
+      "Setting up Google Tag Manager correctly, defining conversion events that actually mean something, adding the GA4 and ad pixel tags most small businesses need, and testing changes before they go live.",
+    category: "Website Growth",
+    date: "2026-12-21",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["google tag manager", "conversion tracking", "website growth"]
   }
 ];
 
