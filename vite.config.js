@@ -123,7 +123,8 @@ export default defineConfig({
         article101: resolve(root, "articles/robots-txt-xml-sitemaps-guide.html"),
         article102: resolve(root, "articles/google-algorithm-updates-recovery-guide.html"),
         article103: resolve(root, "articles/on-site-search-optimization-guide.html"),
-        article104: resolve(root, "articles/google-tag-manager-conversion-tracking-guide.html")
+        article104: resolve(root, "articles/google-tag-manager-conversion-tracking-guide.html"),
+        article105: resolve(root, "articles/native-advertising-sponsored-content-guide.html")
       }
     }
   }
