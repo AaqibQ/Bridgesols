@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Email Marketing Compliance in Pakistan: PECA 2016 and the &quot;Spamming&quot; Offence</title>
+    <link>https://bridgesols.com/articles/email-marketing-compliance-pakistan-peca.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/email-marketing-compliance-pakistan-peca.html</guid>
+    <pubDate>Fri, 25 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>Pakistan has no CAN-SPAM-style email law and no data protection act in force yet, but it does have a criminal &apos;spamming&apos; offence under PECA 2016. What it actually requires before a business sends marketing email, and how FIA enforces it.</description>
+  </item>
   <item>
     <title>Reddit Marketing for Small Businesses: A Practical Guide to Building Credibility Without Getting Banned</title>
     <link>https://bridgesols.com/articles/reddit-marketing-for-small-businesses.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>Account setup on limited data budgets, Roman Urdu content that performs, DM-driven sales and cash on delivery, and realistic PKR influencer and ad costs — a practical Instagram marketing guide for Pakistan.</description>
-  </item>
-  <item>
-    <title>Yelp for US Small Businesses: A Practical Guide to Reviews, Ads, and Reputation</title>
-    <link>https://bridgesols.com/articles/yelp-marketing-for-us-small-businesses.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/yelp-marketing-for-us-small-businesses.html</guid>
-    <pubDate>Mon, 23 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Digital Marketing</category>
-    <description>Claiming and optimizing a Yelp profile, how Yelp&apos;s review filter actually works, responding to reviews, realistic Yelp Ads costs, and the mistakes that cost US small businesses leads on the platform.</description>
   </item>
 </channel>
 </rss>

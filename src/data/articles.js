@@ -1166,6 +1166,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["reddit marketing", "digital marketing", "community marketing"]
+  },
+  {
+    slug: "email-marketing-compliance-pakistan-peca",
+    title: "Email Marketing Compliance in Pakistan: PECA 2016 and the \"Spamming\" Offence",
+    excerpt:
+      "Pakistan has no CAN-SPAM-style email law and no data protection act in force yet, but it does have a criminal 'spamming' offence under PECA 2016. What it actually requires before a business sends marketing email, and how FIA enforces it.",
+    category: "Digital Marketing",
+    date: "2026-12-25",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["pakistan", "email marketing", "compliance"]
   }
 ];
 
