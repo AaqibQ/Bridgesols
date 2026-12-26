@@ -126,7 +126,8 @@ export default defineConfig({
         article104: resolve(root, "articles/google-tag-manager-conversion-tracking-guide.html"),
         article105: resolve(root, "articles/native-advertising-sponsored-content-guide.html"),
         article106: resolve(root, "articles/reddit-marketing-for-small-businesses.html"),
-        article107: resolve(root, "articles/email-marketing-compliance-pakistan-peca.html")
+        article107: resolve(root, "articles/email-marketing-compliance-pakistan-peca.html"),
+        article108: resolve(root, "articles/qr-code-marketing-small-business-guide.html")
       }
     }
   }

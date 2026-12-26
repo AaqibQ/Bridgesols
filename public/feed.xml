@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>QR Code Marketing: A Practical Guide for Small Businesses</title>
+    <link>https://bridgesols.com/articles/qr-code-marketing-small-business-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/qr-code-marketing-small-business-guide.html</guid>
+    <pubDate>Sat, 26 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>Static vs. dynamic QR codes, real use cases beyond restaurant menus, the design mistakes that cause failed scans, and how to actually track whether a campaign turned into sales.</description>
+  </item>
   <item>
     <title>Email Marketing Compliance in Pakistan: PECA 2016 and the &quot;Spamming&quot; Offence</title>
     <link>https://bridgesols.com/articles/email-marketing-compliance-pakistan-peca.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 25 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>Account setup, the Reels-first algorithm, Instagram Shopping, FTC-compliant influencer partnerships, and realistic USD ad and creator costs — a practical Instagram marketing guide for US small businesses.</description>
-  </item>
-  <item>
-    <title>Instagram Marketing for Businesses in Pakistan: A Practical Guide to a Mobile-First, Visual Market</title>
-    <link>https://bridgesols.com/articles/instagram-marketing-for-businesses-in-pakistan.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/instagram-marketing-for-businesses-in-pakistan.html</guid>
-    <pubDate>Tue, 24 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Digital Marketing</category>
-    <description>Account setup on limited data budgets, Roman Urdu content that performs, DM-driven sales and cash on delivery, and realistic PKR influencer and ad costs — a practical Instagram marketing guide for Pakistan.</description>
   </item>
 </channel>
 </rss>

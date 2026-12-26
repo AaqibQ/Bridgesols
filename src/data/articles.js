@@ -1177,6 +1177,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["pakistan", "email marketing", "compliance"]
+  },
+  {
+    slug: "qr-code-marketing-small-business-guide",
+    title: "QR Code Marketing: A Practical Guide for Small Businesses",
+    excerpt:
+      "Static vs. dynamic QR codes, real use cases beyond restaurant menus, the design mistakes that cause failed scans, and how to actually track whether a campaign turned into sales.",
+    category: "Digital Marketing",
+    date: "2026-12-26",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["qr codes", "digital marketing", "offline to online"]
   }
 ];
 
