@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Google Local Services Ads for US Small Businesses: A Practical Guide to the Google Guaranteed Badge</title>
+    <link>https://bridgesols.com/articles/google-local-services-ads-for-us-small-businesses.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/google-local-services-ads-for-us-small-businesses.html</guid>
+    <pubDate>Mon, 28 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>How Local Services Ads differ from Search ads, which industries qualify, the background check and licensing verification process, pay-per-lead pricing, and how lead disputes actually work.</description>
+  </item>
   <item>
     <title>Website Hosting for Businesses in the UAE: Data Residency, Local Providers, and .ae Domain Registration</title>
     <link>https://bridgesols.com/articles/website-hosting-for-businesses-in-uae.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 27 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>Why a business in the UAE can&apos;t just buy an SMS platform and start sending — TDRA licensing, alphanumeric Sender ID registration, consent rules, and the realistic bulk SMS process.</description>
-  </item>
-  <item>
-    <title>Account-Based Marketing (ABM) for B2B Small Businesses: A Practical Guide to Targeting the Accounts That Actually Matter</title>
-    <link>https://bridgesols.com/articles/account-based-marketing-for-b2b-small-businesses.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/account-based-marketing-for-b2b-small-businesses.html</guid>
-    <pubDate>Thu, 26 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Digital Marketing</category>
-    <description>Building a target account list without a data team, tiering outreach by account value, aligning sales and marketing, and measuring account engagement instead of raw lead counts — a practical ABM guide for small B2B teams.</description>
   </item>
 </channel>
 </rss>

@@ -1199,6 +1199,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["uae", "web hosting", "website growth"]
+  },
+  {
+    slug: "google-local-services-ads-for-us-small-businesses",
+    title: "Google Local Services Ads for US Small Businesses: A Practical Guide to the Google Guaranteed Badge",
+    excerpt:
+      "How Local Services Ads differ from Search ads, which industries qualify, the background check and licensing verification process, pay-per-lead pricing, and how lead disputes actually work.",
+    category: "Digital Marketing",
+    date: "2026-12-28",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["usa", "local services ads", "digital marketing"]
   }
 ];
 
