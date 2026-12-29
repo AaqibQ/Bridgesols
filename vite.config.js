@@ -129,7 +129,8 @@ export default defineConfig({
         article107: resolve(root, "articles/email-marketing-compliance-pakistan-peca.html"),
         article108: resolve(root, "articles/qr-code-marketing-small-business-guide.html"),
         article109: resolve(root, "articles/website-hosting-for-businesses-in-uae.html"),
-        article110: resolve(root, "articles/google-local-services-ads-for-us-small-businesses.html")
+        article110: resolve(root, "articles/google-local-services-ads-for-us-small-businesses.html"),
+        article111: resolve(root, "articles/push-notification-marketing-small-business-guide.html")
       }
     }
   }

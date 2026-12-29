@@ -6,7 +6,15 @@
   <atom:link href="https://bridgesols.com/feed.xml" rel="self" type="application/rss+xml" />
   <description>Practical guides on digital marketing, SEO, content, and building sustainable online businesses.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 07:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Push Notification Marketing: A Practical Guide for Small Businesses</title>
+    <link>https://bridgesols.com/articles/push-notification-marketing-small-business-guide.html</link>
+    <guid isPermaLink="true">https://bridgesols.com/articles/push-notification-marketing-small-business-guide.html</guid>
+    <pubDate>Tue, 29 Dec 2026 07:30:00 GMT</pubDate>
+    <category>Digital Marketing</category>
+    <description>Web push vs. app push, opt-in mechanics that don&apos;t tank your subscriber count, segmentation and timing that avoid the unsubscribe button, and the metrics that tell you if it&apos;s working.</description>
+  </item>
   <item>
     <title>Google Local Services Ads for US Small Businesses: A Practical Guide to the Google Guaranteed Badge</title>
     <link>https://bridgesols.com/articles/google-local-services-ads-for-us-small-businesses.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 28 Nov 2026 07:30:00 GMT</pubDate>
     <category>Digital Marketing</category>
     <description>How Google Shopping ads and Performance Max actually work, what a product feed needs to get approved, bidding strategies, and the mistakes that waste e-commerce ad budget fastest.</description>
-  </item>
-  <item>
-    <title>SMS Marketing for Businesses in the UAE: A Practical Guide to TDRA Compliance and Bulk SMS Registration</title>
-    <link>https://bridgesols.com/articles/sms-marketing-for-businesses-in-uae.html</link>
-    <guid isPermaLink="true">https://bridgesols.com/articles/sms-marketing-for-businesses-in-uae.html</guid>
-    <pubDate>Fri, 27 Nov 2026 07:30:00 GMT</pubDate>
-    <category>Digital Marketing</category>
-    <description>Why a business in the UAE can&apos;t just buy an SMS platform and start sending — TDRA licensing, alphanumeric Sender ID registration, consent rules, and the realistic bulk SMS process.</description>
   </item>
 </channel>
 </rss>

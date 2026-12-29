@@ -1210,6 +1210,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["usa", "local services ads", "digital marketing"]
+  },
+  {
+    slug: "push-notification-marketing-small-business-guide",
+    title: "Push Notification Marketing: A Practical Guide for Small Businesses",
+    excerpt:
+      "Web push vs. app push, opt-in mechanics that don't tank your subscriber count, segmentation and timing that avoid the unsubscribe button, and the metrics that tell you if it's working.",
+    category: "Digital Marketing",
+    date: "2026-12-29",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["push notifications", "digital marketing", "marketing automation"]
   }
 ];
 
