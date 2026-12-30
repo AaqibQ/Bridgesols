@@ -1221,6 +1221,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["push notifications", "digital marketing", "marketing automation"]
+  },
+  {
+    slug: "ecommerce-shipping-fulfillment-pakistan",
+    title: "E-Commerce Shipping and Fulfillment in Pakistan: Courier Comparison, COD Logistics, and Return Rates",
+    excerpt:
+      "Comparing TCS, Leopards, Call Courier, BlueEx, PostEx, and Trax, packaging and dimensional weight, COD reconciliation cycles, and how to bring down refusal and return rates.",
+    category: "Online Business",
+    date: "2026-12-30",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["pakistan", "shipping and fulfillment", "online business"]
   }
 ];
 
