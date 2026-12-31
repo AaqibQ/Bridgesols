@@ -131,7 +131,8 @@ export default defineConfig({
         article109: resolve(root, "articles/website-hosting-for-businesses-in-uae.html"),
         article110: resolve(root, "articles/google-local-services-ads-for-us-small-businesses.html"),
         article111: resolve(root, "articles/push-notification-marketing-small-business-guide.html"),
-        article112: resolve(root, "articles/ecommerce-shipping-fulfillment-pakistan.html")
+        article112: resolve(root, "articles/ecommerce-shipping-fulfillment-pakistan.html"),
+        article113: resolve(root, "articles/ecommerce-shipping-fulfillment-uae.html")
       }
     }
   }
