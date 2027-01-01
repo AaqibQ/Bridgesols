@@ -1243,6 +1243,17 @@ export const articles = [
     readingTime: "12 min read",
     author: "BridgeSols Editorial",
     tags: ["uae", "shipping and fulfillment", "online business"]
+  },
+  {
+    slug: "international-seo-hreflang-guide",
+    title: "International SEO: A Practical Guide to Structuring a Multi-Country Website and Implementing Hreflang Correctly",
+    excerpt:
+      "Choosing between ccTLDs, subdomains, and subfolders, implementing hreflang without the mistakes that cause it to be ignored, and why translation alone under-ranks without real localization.",
+    category: "SEO",
+    date: "2027-01-01",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["international seo", "hreflang", "technical seo"]
   }
 ];
 
