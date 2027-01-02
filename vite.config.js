@@ -133,7 +133,8 @@ export default defineConfig({
         article111: resolve(root, "articles/push-notification-marketing-small-business-guide.html"),
         article112: resolve(root, "articles/ecommerce-shipping-fulfillment-pakistan.html"),
         article113: resolve(root, "articles/ecommerce-shipping-fulfillment-uae.html"),
-        article114: resolve(root, "articles/international-seo-hreflang-guide.html")
+        article114: resolve(root, "articles/international-seo-hreflang-guide.html"),
+        article115: resolve(root, "articles/programmatic-advertising-guide.html")
       }
     }
   }

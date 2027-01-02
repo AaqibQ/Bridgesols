@@ -1245,6 +1245,17 @@ export const articles = [
     tags: ["uae", "shipping and fulfillment", "online business"]
   },
   {
+    slug: "programmatic-advertising-guide",
+    title: "Programmatic Advertising: A Practical Guide to DSPs, Real-Time Bidding, and Display Ad Networks",
+    excerpt:
+      "How the real-time auction behind most of the internet's display and video ads actually works, which self-serve DSPs a small business can realistically use, and the mistakes that waste budget fastest.",
+    category: "Digital Marketing",
+    date: "2027-01-02",
+    readingTime: "12 min read",
+    author: "BridgeSols Editorial",
+    tags: ["programmatic advertising", "digital marketing", "display ads"]
+  },
+  {
     slug: "international-seo-hreflang-guide",
     title: "International SEO: A Practical Guide to Structuring a Multi-Country Website and Implementing Hreflang Correctly",
     excerpt:
